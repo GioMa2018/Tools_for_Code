@@ -1,0 +1,16 @@
+# ============================================================
+# Code Generator Pro — Dependencias
+# ============================================================
+# La aplicación usa solo la librería estándar de Python 3.8+
+# No se requieren instalaciones adicionales para ejecutarla.
+#
+# tkinter   → incluido en Python (UI de escritorio)
+# re        → incluido en Python (expresiones regulares)
+# json      → incluido en Python (exportación JSON)
+# os        → incluido en Python (manejo de archivos)
+# datetime  → incluido en Python (timestamps)
+#
+# ── El código GENERADO usa estas librerías (no la app) ──────
+# pyodbc>=4.0.39        # Python repository (pip install pyodbc)
+# mssql>=2.7.0          # JavaScript Node.js  (npm install mssql)
+# System.Data.SqlClient # C# ADO.NET         (NuGet)
